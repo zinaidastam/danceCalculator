@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Main Menu</title>
+    <style>
+        /* Basic CSS for layout */
+        .container {
+            text-align: center;
+            margin-top: 50px;
+        }
+        .image {
+            display: inline-block;
+            margin: 10px;
+        }
+        .title {
+            font-size: 24px;
+            font-weight: bold;
+            text-align: left;
+            margin-bottom: 20px;
+        }
+        .welcome {
+            font-size: 18px;
+            font-weight: bold;
+            text-align: left;
+            margin-bottom: 10px;
+        }
+        .message {
+            font-size: 16px;
+            text-align: left;
+            margin-bottom: 20px;
+        }
+        .buttons {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="buttons">
+            <button onclick="location.href='/logout'">Logout</button>
+            <button onclick="location.href='/profile'">Check Profile</button>
+        </div>
+        <h1 class="title">Dance Calculator</h1>
+        <div class="welcome">
+            <p>Welcome {{ nickname }}</p>
+        </div>
+        <div class="message">
+            <p>Choose what pose you would like to master</p>
+        </div>
+        
+        <!-- Image 1 -->
+        <div class="image">
+            <form method="POST" action="{{ url_for('main_page') }}">
+                <input type="hidden" name="selected_dance_pose" value="arabesque.jpg">
+                <button type="submit" style="border:none; background:none; padding:0;"><img src="https://images.squarespace-cdn.com/content/v1/5238dfcae4b0468ec26edfdb/1587176138715-0UJZ6ZMNWW15WVPJPIAU/172A7120.jpg" alt="Ballet" width="200"></button>
+            </form>
+            <p>Arabesque</p>
+        </div>
+        
+        <!-- Image 2 -->
+        <div class="image">
+            <form method="POST" action="{{ url_for('main_page') }}">
+                <input type="hidden" name="selected_dance_pose" value="retire.jpg">
+                <button type="submit" style="border:none; background:none; padding:0;"><img src="https://miro.medium.com/v2/resize:fit:720/0*7mTR-JSzSH-rgqJX.jpg" alt="Contemporary" width="200"></button>
+            </form>
+            <p>Retire</p>
+        </div>
+        
+        <!-- Image 3 -->
+        <div class="image">
+            <form method="POST" action="{{ url_for('main_page') }}">
+                <input type="hidden" name="selected_dance_pose" value="jazz_fourth.jpg">
+                <button type="submit" style="border:none; background:none; padding:0;"><img src="https://i.ytimg.com/vi/SttryDeu47s/maxresdefault.jpg" alt="Hip Hop" width="200"></button>
+            </form>
+            <p>Jazz fourth</p>
+        </div>
+        
+        </div>
+    </div>
+</body>
+</html>

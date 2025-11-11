@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dance Calculator</title>
+</head>
+<body>
+    <h1>Dance Calculator</h1>
+    <h2>Results</h2>
+    <div>
+        <h3>Overall Score:</h3>
+        <p id="overall-score">{{ overall_score }}</p> <!-- Display overall score -->
+    </div>
+    <div>
+        <h3>Improvement Score:</h3>
+        <p id="improvement-score">{{ improvement_score }}</p> <!-- Display improvement score -->
+    </div>
+    <!-- Button to redirect to main page -->
+    <form action="{{ url_for('main_page') }}" method="get">
+        <button type="submit">Go to Main Page</button>
+    </form>
+</body>
+</html>
+
+
+

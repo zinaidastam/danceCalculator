@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dance Calculator - Profile</title>
+</head>
+<body>
+    <h1>Dance Calculator</h1>
+    <h2>Profile</h2>
+    <div>
+        <h3>User Information</h3>
+        <p><strong>Name:</strong> {{ user_name }}</p>
+        <p><strong>Email:</strong> {{ user_email }}</p>
+        <p><strong>Username:</strong> {{ user_username }}</p>
+    </div>
+    <div>
+        <h3>Previous Submissions</h3>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Pose Name</th>
+                    <th>Overall Score</th>
+                    <th>Improvement Score</th>
+                    <th>Date Time</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- begins a loop -->
+                {% for submission in submissions %}
+                <tr>
+                    <td>{{ submission[0] }}</td>
+                    <td>{{ submission[1] }}</td>
+                    <td>{{ submission[2] }}</td>
+                    <td>{{ submission[3] }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    <div>
+        <form action="/main_page">
+            <button type="submit">Back to Main Page</button>
+        </form>
+    </div>
+</body>
+</html>
+

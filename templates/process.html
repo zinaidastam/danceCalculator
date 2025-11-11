@@ -1,0 +1,34 @@
+<!-- {% extends 'layout.html' %}
+{% block ourpage %}
+<div class="container">
+
+	<form method="post" action="/upload" enctype="multipart/form-data">
+		<div class="form-group">
+			<label for="img">Image</label>
+			<input type="file" class="form-control-file" name="img" accept="image/*" id="img"  aria-describedby="fileHelpId">
+			<small id="fileHelpId" class="form-text text-muted">Select Image</small>
+		</div>
+
+		<input type="submit" value="Submit" class="btn btn-primary">
+
+	</form>
+
+</div>
+
+{% endblock %} -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Image</title>
+</head>
+<body>
+    <h2>Upload Image</h2>
+    <form action="/upload" method="post" enctype="multipart/form-data">
+        <input type="file" name="image" accept="image/jpeg, image/png, image/gif, image/bmp" required>
+        <button type="submit">Upload</button>
+    </form>
+</body>
+</html>
